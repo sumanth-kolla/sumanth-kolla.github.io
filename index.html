@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sumanth Kolla | Senior Software Engineer</title>
-  <meta name="description" content="Sumanth Kolla is a senior full-stack software engineer in San Jose, CA, building Java and Spring Boot microservices, event-driven backends, React apps and LLM integrations.">
+  <meta name="description" content="Sumanth Kolla is a senior full-stack software engineer in San Jose, CA, building Java and Spring Boot microservices, event-driven backends, React apps and LLM integrations, including Zoom Clinical Notes and Zoom's EHR integrations.">
   <meta property="og:title" content="Sumanth Kolla | Senior Software Engineer">
   <meta property="og:description" content="Senior full-stack engineer: Java, Spring Boot, Kafka, React, LLM integrations, MCP and AI agent tools.">
   <meta property="og:type" content="website">
@@ -49,7 +49,7 @@
           <h1>Sumanth Kolla</h1>
           <p class="lede">
             I build web applications, Java and Spring Boot microservices, and event-driven backends,
-            and for the last two years I've been putting LLM features into production: an AI note-generation
+            and for the last two years I've been putting LLM features into production: Zoom Clinical Notes, an AI note-generation
             platform, an MCP server, and an EHR connector that gives AI agents the tools to power patient self-service.
           </p>
           <div class="cta">
@@ -60,7 +60,7 @@
           </div>
           <ul class="stats" aria-label="Highlights">
             <li><strong>6+</strong><span>years building software</span></li>
-            <li><strong>~2,000</strong><span>AI-generated clinical notes a week on a platform I architected</span></li>
+            <li><strong>~2,000</strong><span>AI-generated clinical notes a week on Zoom Clinical Notes, which I architected</span></li>
             <li><strong>5</strong><span>EHR platforms integrated, including Epic and Oracle Health</span></li>
           </ul>
         </div>
@@ -80,10 +80,10 @@
           Redis and React, and over the past two years I've focused on LLM integration, MCP and AI agent tooling.
         </p>
         <p>
-          At Zoom I architected the AI clinical note-generation platform end to end. Audio is captured live over
+          At Zoom I architected Zoom Clinical Notes, the AI clinical note-generation platform, end to end. Audio is captured live over
           WebSockets and passed through an event-driven pipeline to an LLM service run by a partner team, and the
           platform now produces about 2,000 notes a week. Around it I built an MCP server, public APIs and an LLM
-          assistant for note templates. Before that I built EHR integrations with Epic, Oracle Health, athenahealth,
+          assistant for note templates, and a Chrome and Edge extension that puts notes into the EHR. Before that I built EHR integrations with Epic, Oracle Health, athenahealth,
           Veradigm and ELLKAY, and spent a lot of time making them fast and hard to break.
         </p>
         <p>
@@ -99,12 +99,18 @@
     <section id="work" class="section alt">
       <div class="wrap">
         <h2><span>02</span> Selected work</h2>
+        <p class="section-note">Where a product is public, the links go to Zoom's own pages for it: product pages, marketplace listings, the Chrome Web Store and developer docs.</p>
         <div class="cards">
           <article class="card">
             <p class="tag">AI · Architecture</p>
-            <h3>AI clinical note-generation platform</h3>
-            <p>Architected the platform end to end: live audio capture over WebSockets, an event-driven Kafka handoff and a two-stage LLM service. It replaced a third-party vendor with in-house models and now produces about 2,000 notes a week.</p>
+            <h3>Zoom Clinical Notes</h3>
+            <p>Architected Zoom's AI clinical note-generation platform end to end: live audio capture over WebSockets, an event-driven Kafka handoff and a two-stage LLM service. It replaced a third-party vendor with in-house models and now produces about 2,000 notes a week.</p>
             <ul class="chips"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>WebSockets</li><li>DynamoDB</li><li>Redis</li></ul>
+            <ul class="links">
+              <li><a href="https://www.zoom.com/en/industry/healthcare/solutions/clinical-notes/" target="_blank" rel="noopener">Product page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+              <li><a href="https://developers.zoom.us/docs/api/healthcare/" target="_blank" rel="noopener">Public Clinical Notes API<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+              <li><a href="https://developers.zoom.us/docs/api/healthcare/events/" target="_blank" rel="noopener">Clinical Notes webhooks<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+            </ul>
           </article>
           <article class="card">
             <p class="tag">AI · MCP</p>
@@ -117,6 +123,9 @@
             <h3>Epic connector for an AI virtual agent</h3>
             <p>Prototyped and shipped a reusable connector that turns Epic workflows (identity verification, scheduling, payments, refills) into agent tools, then prompt-engineered the skills that let patients self-serve common call-center requests.</p>
             <ul class="chips"><li>Agent tools</li><li>Prompt engineering</li><li>OAuth 2.0</li><li>FHIR</li></ul>
+            <ul class="links">
+              <li><a href="https://news.zoom.com/zoom-expands-healthcare-solutions-to-streamline-workflows-and-strengthen-patient-engagement/" target="_blank" rel="noopener">Zoom's Epic announcement<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+            </ul>
           </article>
           <article class="card">
             <p class="tag">Event-driven</p>
@@ -126,15 +135,23 @@
           </article>
           <article class="card">
             <p class="tag">Frontend</p>
-            <h3>Browser extension and React portal</h3>
+            <h3>Zoom Clinical Notes extension and portal</h3>
             <p>Shipped a Manifest V3 Chrome and Edge extension that fills AI-generated notes into a third-party EHR in one click and stores no patient data in the browser, plus the React notes portal and side panel.</p>
             <ul class="chips"><li>React</li><li>Manifest V3</li><li>Chrome and Edge</li></ul>
+            <ul class="links">
+              <li><a href="https://chromewebstore.google.com/detail/zoom-clinical-notes/pgnkfiglpjfppbdldhgfglfpdhkfhpob" target="_blank" rel="noopener">Chrome Web Store<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+              <li><a href="https://marketplace.zoom.us/apps/nYUxHr7MQTeZe-hwjdy84A" target="_blank" rel="noopener">Zoom App Marketplace<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+            </ul>
           </article>
           <article class="card">
-            <p class="tag">Reliability · Performance</p>
-            <h3>Faster, sturdier integrations</h3>
-            <p>Cut video-visit launch time from 4–5s to 1–2s, reduced customers' API usage by 60% with Redis caching, and added a per-tenant circuit breaker so one failing hospital can't block visits for everyone else.</p>
-            <ul class="chips"><li>Redis</li><li>Concurrency</li><li>Circuit breaking</li><li>Grafana</li></ul>
+            <p class="tag">EHR integrations · Reliability</p>
+            <h3>Zoom's EHR telehealth integrations</h3>
+            <p>Built and extended Zoom's telehealth EHR integrations, such as Epic. Cut video-visit launch time from 4–5s to 1–2s, reduced customers' API usage by 60% with Redis caching, and added a per-tenant circuit breaker so one failing hospital can't block visits for everyone else.</p>
+            <ul class="chips"><li>Java</li><li>Redis</li><li>Concurrency</li><li>Circuit breaking</li><li>Grafana</li></ul>
+            <ul class="links">
+              <li><a href="https://marketplace.zoom.us/apps/iDBfG3vAQhWONzd_ppLy9g" target="_blank" rel="noopener">Epic on Zoom Marketplace<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+              <li><a href="https://marketplace.zoom.us/apps/2unqfZzrTImmMIgeT5fnaw" target="_blank" rel="noopener">Epic FHIR<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+            </ul>
           </article>
         </div>
       </div>
@@ -150,12 +167,13 @@
             <div class="what">
               <h3>Senior Software Engineer, Healthcare AI Integrations <span class="at">· Zoom</span></h3>
               <ul>
-                <li>Architected the AI clinical note-generation platform end to end with Java, Spring Boot, WebSockets, Kafka, Redis and DynamoDB.</li>
-                <li>Built an MCP server, public APIs and an LLM assistant that drafts and cleans up customer note templates.</li>
-                <li>Shipped an Epic connector that gives Zoom's AI virtual agent tools for scheduling, payments and refills.</li>
-                <li>Designed a pluggable adapter that streams real-time audio to each customer's chosen AI vendor over authenticated WebSockets.</li>
+                <li>Architected Zoom Clinical Notes, which now produces about 2,000 notes a week, end to end with Java, Spring Boot, WebSockets, Kafka, Redis and DynamoDB.</li>
                 <li>Built LLM prototypes for pre-visit summaries, medication extraction and handoff notes that shaped the next roadmap.</li>
-                <li>Served as the team's security reviewer for two years and mentored two engineers.</li>
+                <li>Built an event-driven Java and Kafka pipeline that turns HL7 hospital admission events into care-team chat channels.</li>
+                <li>Served as the team's security reviewer for two years, focused on role-based access control and account-level data isolation, and mentored two engineers.</li>
+                <li>Shipped an Epic connector that gives Zoom's AI virtual agent tools for identity verification, scheduling, payments and refills.</li>
+                <li>Built an MCP server, public APIs and an LLM assistant that drafts and cleans up customer note templates.</li>
+                <li>Shipped the Zoom Clinical Notes Chrome and Edge extension in React and TypeScript, plus the notes web portal.</li>
               </ul>
             </div>
           </li>
@@ -187,7 +205,8 @@
               <h3>System Engineer <span class="at">· Tata Consultancy Services</span></h3>
               <ul>
                 <li>Built Spring REST microservices and an Angular loan-management application with role-based access and automated tests.</li>
-                <li>Built an outage and maintenance tracker with automated reporting, which earned the Best Promising Fresher Award.</li>
+                <li>Reduced time to resolve critical production errors by 14% as the incident point of contact on a 24/7 on-call rotation.</li>
+                <li>Built a web app that tracked production outages and maintenance windows and sent automated reports to the team.</li>
               </ul>
             </div>
           </li>
